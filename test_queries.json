@@ -1,0 +1,20 @@
+[
+  {
+    "query": "What is Article 21?",
+    "relevant_chunks": [
+      "No person shall be deprived of his life or personal liberty"
+    ]
+  },
+  {
+    "query": "What is Right to Equality?",
+    "relevant_chunks": [
+      "The State shall not deny to any person equality before the law"
+    ]
+  },
+  {
+    "query": "What are Fundamental Rights?",
+    "relevant_chunks": [
+      "Fundamental Rights are enshrined in Part III of the Constitution"
+    ]
+  }
+]
