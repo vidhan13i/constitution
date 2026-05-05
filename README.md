@@ -28,7 +28,7 @@ graph TD
         D --> E[(Chroma Vector DB)]
     end
 
-    subgraph Querying Pipeline (RAG)
+    subgraph Querying Pipeline
         F[User Query] --> G[HuggingFaceEmbeddings]
         G --> H{Similarity Search}
         H -->|k=8 nearest chunks| E
